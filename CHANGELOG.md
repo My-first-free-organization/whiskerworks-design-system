@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 187
-- design-system: maintenance and dependency updates (2026-12-16 13:43)
+## Sprint 188
+- design-system: maintenance and dependency updates (2026-12-17 07:42)
